@@ -6,7 +6,7 @@ Step 1. Download the plugin and add to your ~\XrmToolBox\Plugins folder.
 Step 2. Select 'Soap Logger' from the list.
 
 Step 3. Enter Action name in Request Name, Entity logical name and Record Guid.
-![](https://github.com/santoshCRM/Soaplogger/blob/master/screen.PNG)
+![](https://github.com/santoshCRM/SoapLogger/blob/master/screen.PNG)
 
 Step 4. Click on Execute to get the result.
 
